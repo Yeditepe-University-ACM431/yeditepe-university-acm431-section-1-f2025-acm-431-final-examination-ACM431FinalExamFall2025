@@ -14,6 +14,14 @@ import com.yeditepe.finalexam.viewmodel.TaskViewModel
 fun TaskListScreen(viewModel: TaskViewModel = viewModel()) {
 
     // TODO 3: Read task list from ViewModel
+    val taskList by viewModel.tasks.collectAsState()
+
+    Column {
+        Text(
+            text = "My Tasks",
+            style = MaterialTheme.typography.headlineMedium,
+            modifier = Modifier.padding(16.dp)
+        )
 
     Column {
         // TODO 4: Display task titles and completion status
